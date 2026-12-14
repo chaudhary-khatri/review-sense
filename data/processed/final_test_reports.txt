@@ -1,0 +1,47 @@
+
+=================================================================
+ENGLISH FINAL TEST RESULTS
+=================================================================
+Accuracy: 0.8369
+Macro F1: 0.6618
+Weighted F1: 0.8432
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative     0.6947    0.7386    0.7159       459
+     Neutral     0.3178    0.3908    0.3505       261
+    Positive     0.9361    0.9024    0.9190      2469
+
+    accuracy                         0.8369      3189
+   macro avg     0.6495    0.6773    0.6618      3189
+weighted avg     0.8508    0.8369    0.8432      3189
+
+Confusion Matrix:
+[[ 339   62   58]
+ [  65  102   94]
+ [  84  157 2228]]
+
+
+=================================================================
+HINDI FINAL TEST RESULTS
+=================================================================
+Accuracy: 0.7217
+Macro F1: 0.6712
+Weighted F1: 0.7232
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative     0.7932    0.7891    0.7911       384
+     Neutral     0.4114    0.4286    0.4198       168
+    Positive     0.8091    0.7962    0.8026       314
+
+    accuracy                         0.7217       866
+   macro avg     0.6712    0.6713    0.6712       866
+weighted avg     0.7249    0.7217    0.7232       866
+
+Confusion Matrix:
+[[303  62  19]
+ [ 56  72  40]
+ [ 23  41 250]]

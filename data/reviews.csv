@@ -1,0 +1,32 @@
+
+review,sentiment
+"This product is amazing and works perfectly",Positive
+"Excellent quality, I absolutely love it",Positive
+"Very happy with this purchase",Positive
+"Great value for money",Positive
+"Fast delivery and excellent packaging",Positive
+"The product exceeded my expectations",Positive
+"Really useful and easy to use",Positive
+"Fantastic product, highly recommended",Positive
+"Good quality and worth buying",Positive
+"I am satisfied with this product",Positive
+"Very poor quality and disappointing",Negative
+"Completely useless, waste of money",Negative
+"Stopped working after two days",Negative
+"I hate this product",Negative
+"Terrible experience, do not buy it",Negative
+"Poor packaging and damaged product",Negative
+"Not worth the price at all",Negative
+"Very disappointed with the quality",Negative
+"The product is defective",Negative
+"Bad experience, I want a refund",Negative
+"The product is okay",Neutral
+"Average quality for the price",Neutral
+"Nothing special about this product",Neutral
+"It works as described",Neutral
+"Delivery was on time",Neutral
+"The product is neither good nor bad",Neutral
+"Decent product but could be better",Neutral
+"Received the item as expected",Neutral
+"Quality is acceptable",Neutral
+"It is an ordinary product",Neutral
